@@ -40,4 +40,5 @@ Permite converter valores de **Real Brasileiro (BRL)** para **Dólar Americano (
 │   ├── Libra.png    # Ícone da Libra
 │   ├── Bitcoin.png  # Ícone do Bitcoin
 │   └── Vector.png   # Ícone da seta indicadora
+|   └── animation.gif # Prévia animada do projeto
 └── README.md        # Documentação
